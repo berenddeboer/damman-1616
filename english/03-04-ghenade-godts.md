@@ -268,7 +268,7 @@ Answer.
 Or did they think this would be judged contrary to what they write, pag.250.l.30. and pag.253.l.27, which was quoted above? So I also think they should not have said that the Swiss confession explained no further than the words they produce convey. For surely these latter words go somewhat further in explanation.
 
 <!-- B075 -->
-The Bohemian confession / cap.4. {[onzeker: 2.]} {p.199. l.3.}
+The Bohemian confession / cap.4. {[uncertain: 2.]} {p.199. l.3.}
 
 > Man’s will, which was formerly free, is now so corrupted and weakened that from now on, of itself and without divine grace, it has no full choice or inclination, much less the power, to choose the good that pleases God. For although it fell knowingly and willingly, it has nevertheless been unable to rise from the fall of itself and by its own powers.
 
